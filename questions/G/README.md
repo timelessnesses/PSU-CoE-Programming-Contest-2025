@@ -2,9 +2,7 @@
 From a group of points in 3D space (x, y ,z), find the maximum distance between any two points. A formula to calculate the distance between two points is given below.
 
 $$
-    
-        distance = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}
-    
+distance = \sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2 + (z_1 - z_2)^2}
 $$
 
 ## Input
