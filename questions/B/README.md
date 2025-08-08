@@ -3,12 +3,10 @@
 From N amount of data that is between -1,000 and 1000, find the mean square of the data that can be calculated by averaging the sum of elements being powered to 2 as shown in the formula below.
 
 $$
-    \[
-        data: \quad x_1, x_2, x_3, \dotsc, x_n
-    \]
-    \[
-        MS = \frac{\sum_{i=1}^n (x_i^2)}{n}
-    \]
+data: \quad x_1, x_2, x_3, \dotsc, x_n
+$$
+$$
+MS = \frac{\sum_{i=1}^n (x_i^2)}{n}
 $$
 
 ## Input
