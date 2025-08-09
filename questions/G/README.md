@@ -1,4 +1,5 @@
 # Problem G: Max Distance
+
 From a group of points in 3D space (x, y ,z), find the maximum distance between any two points. A formula to calculate the distance between two points is given below.
 
 $$
