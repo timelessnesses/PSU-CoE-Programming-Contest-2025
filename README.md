@@ -5,7 +5,7 @@ This repository contains the questions and solutions for the PSU-CoE Programming
 ## Reminder
 
 Codes will be Python only for now. Test cases will be provided soon enough. (They didn't release test cases for their PC2 system so why not make it on our own)  
-Practice questions are for testing the system for the PC2 system, you can skip it since they're realitvely easy.
+Practice questions are for testing the system for the PC2 system, you can skip it since they're relatively easy.
 
 ## Setup with PC2
 
